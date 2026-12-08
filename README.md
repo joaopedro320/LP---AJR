@@ -33,7 +33,7 @@ Landing page da AJR (construções, reformas e marmoraria, São Paulo/SP). Proje
 
 ## Pendências antes de publicar
 
-- **WhatsApp**: o briefing veio com `119530952`, número incompleto (faltam dígitos). Usei o da apresentação institucional, **(11) 94846-4283**, que é o contato da AJR Construções. Confirmar com o cliente e, se mudar, trocar em:
+- **WhatsApp**: número confirmado pelo cliente: **(11) 95304-0952** (usado no botão, links, contato e JSON-LD).
   - `assets/js/main.js` (constante `WA_NUMBER`)
   - `index.html` (texto do contato e `telephone` no JSON-LD)
   - `obrigado.html` e `404.html` (links wa.me)

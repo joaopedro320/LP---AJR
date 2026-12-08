@@ -2,7 +2,7 @@
   "use strict";
 
   // Número de WhatsApp (só dígitos, com 55 + DDD). Confirmar com o cliente antes de publicar.
-  var WA_NUMBER = "5511948464283";
+  var WA_NUMBER = "5511953040952";
   var WA_DEFAULT = "Olá! Vim pelo site da AJR e gostaria de um orçamento.";
 
   // URL do Web App do Google Apps Script (Implantar > Nova implantação > App da Web).
